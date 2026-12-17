@@ -1,0 +1,38 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "kb-voice"
+version = "0.1.0"
+description = "Turn local voice dictation into concise /no-prose local-kb notes"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Gleb / TaWerKa111" }]
+keywords = ["voice", "dictation", "local-kb", "knowledge-base", "cli", "whisper", "gigaam", "handy"]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Environment :: Console",
+  "Intended Audience :: Developers",
+  "License :: OSI Approved :: MIT License",
+  "Operating System :: MacOS",
+  "Operating System :: POSIX :: Linux",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Topic :: Utilities",
+]
+dependencies = []
+
+[project.scripts]
+kb-voice = "kb_voice.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/TaWerKa111/kb-voice"
+Repository = "https://github.com/TaWerKa111/kb-voice"
+Issues = "https://github.com/TaWerKa111/kb-voice/issues"
+
+[tool.setuptools.packages.find]
+where = ["src"]
