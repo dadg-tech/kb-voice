@@ -1,9 +1,9 @@
 # kb-voice
 
-[![CI](https://github.com/TaWerKa111/kb-voice/actions/workflows/ci.yml/badge.svg)](https://github.com/TaWerKa111/kb-voice/actions/workflows/ci.yml)
+[![CI](https://github.com/dadg-tech/kb-voice/actions/workflows/ci.yml/badge.svg)](https://github.com/dadg-tech/kb-voice/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
-**Turn local voice dictation (RU/EN) into a concise `/no-prose` [local-kb](https://github.com/TaWerKa111/local-kb) note.**
+**Turn local voice dictation (RU/EN) into a concise `/no-prose` [local-kb](https://github.com/dadg-tech/local-kb) note.**
 
 `kb-voice` sits between any dictation source — Handy/GigaAM, Whisper, clipboard, a file, or stdin — and your `local-kb` vault. It sends the messy spoken transcript to a local OpenAI-compatible chat completions endpoint with a strict JSON extraction prompt, validates the result against the `local-kb` note schema and no-prose rules, and writes one Markdown note to `<vault>/<kind-dir>/<slug>.md`. With `--no-llm` it works fully offline using deterministic RU/EN heuristics.
 
@@ -226,7 +226,7 @@ With `--json`, stdout is one object:
 
 ## Integration with handy-ru-mlx
 
-[handy-ru-mlx](https://github.com/TaWerKa111/handy-ru-mlx) gives you fully local RU/EN developer dictation on macOS (Handy + GigaAM-Multilingual-v2 + IT terminology hooks). `kb-voice` does not capture audio itself — it consumes the recognized text that Handy produces.
+[handy-ru-mlx](https://github.com/dadg-tech/handy-ru-mlx) gives you fully local RU/EN developer dictation on macOS (Handy + GigaAM-Multilingual-v2 + IT terminology hooks). `kb-voice` does not capture audio itself — it consumes the recognized text that Handy produces.
 
 1. **Clipboard pipeline (recommended):** dictate with Handy, copy the recognized text (`pbpaste` reads the macOS clipboard), then:
 

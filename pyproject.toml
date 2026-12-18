@@ -30,9 +30,9 @@ dependencies = []
 kb-voice = "kb_voice.cli:main"
 
 [project.urls]
-Homepage = "https://github.com/TaWerKa111/kb-voice"
-Repository = "https://github.com/TaWerKa111/kb-voice"
-Issues = "https://github.com/TaWerKa111/kb-voice/issues"
+Homepage = "https://github.com/dadg-tech/kb-voice"
+Repository = "https://github.com/dadg-tech/kb-voice"
+Issues = "https://github.com/dadg-tech/kb-voice/issues"
 
 [tool.setuptools.packages.find]
 where = ["src"]
